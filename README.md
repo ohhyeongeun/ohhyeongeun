@@ -1,5 +1,11 @@
 ### 안녕하세요, 오현근입니다 👋
 
+<p align="center">
+  <a href="https://ohhyeongeun.github.io/"><img alt="포트폴리오 사이트 바로 가기" src="https://img.shields.io/badge/%F0%9F%8C%90%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EC%82%AC%EC%9D%B4%ED%8A%B8-ohhyeongeun.github.io-2ea44f?style=for-the-badge"></a>
+</p>
+
+> **🌐 [ohhyeongeun.github.io](https://ohhyeongeun.github.io/)** — 제가 만든 웹앱을 설치 없이 브라우저에서 바로 실행해 볼 수 있고, 포트폴리오와 논문도 한곳에 모아 두었습니다.
+
 청주대학교 지적학과(Department of Land Management) 1학년입니다. 땅과 공간 정보를 다루는 지적·측량을 공부하면서, 공개 데이터와 오픈소스로 직접 써 보고 검증할 수 있는 도구를 만들고 있습니다. AI 코딩 에이전트와 함께 일하는 방식을 실험하고, 그 결과를 공개 저장소와 업스트림 기여로 남깁니다.
 
 *1st-year Land Management (cadastre) student at Cheongju University, Korea. I build open tools on public and spatial data, and contribute upstream with AI coding agents in the loop.*
